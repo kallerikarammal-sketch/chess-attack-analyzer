@@ -1,0 +1,26 @@
+{
+  "name": "ചെസ്സ് അറ്റാക്ക് അനലൈസർ — Sacrifice Finder",
+  "short_name": "Attack Chess",
+  "description": "അറ്റാക്കിംഗ് മൂവുകളും സാക്രിഫൈസ് കോമ്പിനേഷനുകളും കണ്ടെത്താനുള്ള ചെസ്സ് അനാലിസിസ് ആപ്പ്",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "ml",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
